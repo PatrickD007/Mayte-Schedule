@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T00:00:00Z",
+  "updatedAt": "2026-12-04T00:00:00Z",
   "entries": [
     {
       "id": "2026-09-04-r1",
@@ -442,6 +442,15 @@
       "oldDate": null,
       "icalUid": "1418fb94e984-c9f5eaa31ea28d0c90804bb06cf7aabe@airbnb.com",
       "sentToPatrick": false
+    },
+    {
+      "id": "2027-02-17-gc",
+      "date": "2027-02-17",
+      "kind": "gc",
+      "room": null,
+      "tag": null,
+      "oldDate": null,
+      "icalUid": null
     }
   ]
 }
