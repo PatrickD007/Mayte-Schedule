@@ -458,10 +458,10 @@
       "checkIn": "2026-12-12",
       "kind": "turnover",
       "room": "1",
-      "tag": "new",
+      "tag": null,
       "oldDate": null,
       "icalUid": "1418fb94e984-a9f8455ef3ab96550a359c7443e5874a@airbnb.com",
-      "sentToPatrick": true
+      "sentToPatrick": false
     },
     {
       "id": "2026-12-21-r2-1418fb94",
@@ -469,10 +469,10 @@
       "checkIn": "2026-12-14",
       "kind": "turnover",
       "room": "2",
-      "tag": "new",
+      "tag": null,
       "oldDate": null,
       "icalUid": "1418fb94e984-4c9d167d3b741924443fab1cf973a96a@airbnb.com",
-      "sentToPatrick": true
+      "sentToPatrick": false
     },
     {
       "id": "2027-01-02-r1-1418fb94",
@@ -483,7 +483,7 @@
       "tag": "new",
       "oldDate": null,
       "icalUid": "1418fb94e984-5cfac5266a70fa29b4e7fdfaf7528273@airbnb.com",
-      "sentToPatrick": false
+      "sentToPatrick": true
     },
     {
       "id": "2026-12-29-r2-1418fb94",
@@ -494,7 +494,7 @@
       "tag": "new",
       "oldDate": null,
       "icalUid": "1418fb94e984-57857a798ccf5be99c6f8fed1d1a5c74@airbnb.com",
-      "sentToPatrick": false
+      "sentToPatrick": true
     },
     {
       "id": "2027-01-02-r2-1418fb94",
@@ -505,7 +505,7 @@
       "tag": "new",
       "oldDate": null,
       "icalUid": "1418fb94e984-bc725768acc9000e9315aaae8dd33020@airbnb.com",
-      "sentToPatrick": false
+      "sentToPatrick": true
     }
   ]
 }
