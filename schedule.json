@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T00:00:00Z",
+  "updatedAt": "2026-12-16T00:00:00Z",
   "entries": [
     {
       "id": "2026-09-04-r1",
@@ -487,14 +487,14 @@
     },
     {
       "id": "2026-12-29-r2-1418fb94",
-      "date": "2026-12-29",
+      "date": "2026-12-31",
       "checkIn": "2026-12-24",
       "kind": "turnover",
       "room": "2",
       "tag": "new",
       "oldDate": null,
       "icalUid": "1418fb94e984-57857a798ccf5be99c6f8fed1d1a5c74@airbnb.com",
-      "sentToPatrick": true
+      "sentToPatrick": false
     },
     {
       "id": "2027-01-02-r2-1418fb94",
@@ -506,6 +506,17 @@
       "oldDate": null,
       "icalUid": "1418fb94e984-bc725768acc9000e9315aaae8dd33020@airbnb.com",
       "sentToPatrick": true
+    },
+    {
+      "id": "2026-12-27-r1-1418fb94",
+      "date": "2026-12-27",
+      "checkIn": "2026-12-20",
+      "kind": "turnover",
+      "room": "1",
+      "tag": "new",
+      "oldDate": null,
+      "icalUid": "1418fb94e984-8e17959351edbae00acf78050a28dabb@airbnb.com",
+      "sentToPatrick": false
     }
   ]
 }
