@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T00:00:00Z",
+  "updatedAt": "2026-12-29T00:00:00Z",
   "entries": [
     {
       "id": "2026-09-04-r1",
@@ -526,6 +526,17 @@
       "tag": null,
       "oldDate": null,
       "icalUid": null
+    },
+    {
+      "id": "2027-01-08-r1-1418fb94",
+      "date": "2027-01-08",
+      "checkIn": "2027-01-03",
+      "kind": "turnover",
+      "room": "1",
+      "tag": "new",
+      "oldDate": null,
+      "icalUid": "1418fb94e984-44ac5dfd34e6e79fc65e71b6403ffb28@airbnb.com",
+      "sentToPatrick": false
     }
   ]
 }
